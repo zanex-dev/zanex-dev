@@ -51,23 +51,30 @@
 
 ---
 
-## 正交架构图谱 · Orthogonal Stack
+## 微内核生态协同 · Ecosystem Synergy
 
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│  Companion & Runtime Layer                                                 │
-│    shinobu (v1.2.0) ── Local Desktop · 7x24 Cloud-Edge · 4-Lock Telegram   │
-├────────────────────────────────────────────────────────────────────────────┤
-│  Cognitive & Prospective Microkernels (100% Locked L0 KV Cache)            │
-│    reiji-maigo (v0.2.1)  ── Two-Tier Bitemporal Memory · Three-Bee Swarm   │
-│    rasen-fuukin (v0.5.1) ── Prospective Intent · Fuzetsu · VoI Whisper     │
-├────────────────────────────────────────────────────────────────────────────┤
-│  Observability, Privacy & Zero-Trust Guardrails                            │
-│    acerola-orion (v2.4.5)   ── 7-Decimal Quota · 250s Cache Radar · Vault  │
-│    agent-blindfold (v1.2.0) ── PreToolUse Local Media & Anti-Ban Firewall  │
-│    kiss-shot (v1.3.0)       ── Untrusted Cloud GPU AES-256-GCM Bridge      │
-└────────────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="assets/ecosystem-synergy_v1.svg" width="100%" alt="zanex-dev 6-Microkernel Ecosystem Synergy Architecture" />
+</p>
+
+6 个微内核之间保持 **0 相互硬依赖**——既可以全栈合体构成 7×24 零信任智能体闭环，也可以按需单拎任意 1 个核直接插入你现有的开发工作流（Claude Code / Gemini CLI / Codex / 任意 MCP 宿主）。
+
+*All 6 microkernels have **zero hard cross-dependencies** — interlock the full stack for a 7×24 zero-trust agent loop, or drop any single kernel standalone into your existing coding agent.*
+
+### 四维咬合机制 · Four-Zone Interlock
+
+- **① 顶层运行时宿主（Host Runtime）**：[`shinobu`](https://github.com/zanex-dev/shinobu)（`v1.2.0`）提供桌面 + 7×24 云边 + 四重锁 Telegram 的零依赖宿主底座；同时其余 5 核通过标准 MCP / Hook / CLI 协议对外暴露，完全兼容任意主流编码智能体。
+- **② 黄金前缀脊柱 × 时空认知双翼（100% Locked L0 KV Spine）**：左翼 [`reiji-maigo`](https://github.com/zanex-dev/reiji-maigo)（`v0.2.1`，向后双时态记忆 + 三蜂蒸馏）与右翼 [`rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin)（`v0.5.1`，向前 TriggerPin + 封绝只读预演 + VoI 耳语门控）仅在需要时经尾部/工具回执按需注入，守住 L0 系统提示词前缀 **100% 锁定、零击穿**。
+- **③ 旁路观测与版本冷库（Sidecar Telemetry & Vault）**：[`acerola-orion`](https://github.com/zanex-dev/acerola-orion)（`v2.4.5`）零侵入旁路运行，实时追踪 250s KV 余温雷达、7 位精度配额与 200K 上下文水位，并在迭代验收后将历史版本经 SHA-256 校验外迁封存至外部不可删冷库。
+- **④ 向内 / 向外零信任双防线（Dual Zero-Trust Perimeter）**：向内由 [`agent-blindfold`](https://github.com/zanex-dev/agent-blindfold)（`v1.2.0`）借 `PreToolUse` 钩子物理挡住本机隐私媒体与越界路径；向外由 [`kiss-shot`](https://github.com/zanex-dev/kiss-shot)（`v1.3.0`）通过端到端 `AES-256-GCM` 密文信箱，将三蜂蒸馏与重推理算力安全卸载至不可信云 GPU。
+
+### 三条即插即用黄金流 · 3 Plug-and-Play Golden Flows
+
+| 场景流 · Flow | 组合微内核 · Stack | 解决的核心痛点 · What It Delivers |
+| :--- | :--- | :--- |
+| **① 极简隐私起步**<br/>*Solo Privacy Shield* | `agent-blindfold` | 单核即插，30 秒为现有编码智能体加上本机媒体物理隔离、定时授权与防封护盾。<br/>*Drop-in `PreToolUse` firewall with timed TTL grants and fail-closed media isolation.* |
+| **② 长会话认知与省钱闭环**<br/>*Cache-Locked Cognition* | `reiji-maigo` + `rasen-fuukin` + `acerola-orion` | 跨会话记忆召回 + 低噪耳语触发 + 250s KV 余温与 200K 水位看护，长程开发稳住缓存命中率。<br/>*Bitemporal recall, VoI whisper nudges, and live cache/quota/waterline telemetry without prefix busting.* |
+| **③ 全栈 7×24 云边零信任合体**<br/>*Full-Stack 7×24 Zero-Trust* | 全部 6 核（`shinobu` + 双翼 + `acerola-orion` + 双防线） | 移动端安全遥控、双翼管过去与未来、向内护本机隐私、向外加密卸载三蜂蒸馏/重推理至云 GPU、旁路监控与冷库封版。<br/>*End-to-end 7×24 companion loop: guarded locally, encrypted over untrusted cloud GPUs, and fully audited.* |
 
 ---
 
