@@ -42,9 +42,9 @@
 
 | 仓库 · Repository | 代号 · Codename | 版本 | 核心定位 · Role &amp; Architecture | 协议 |
 | :--- | :--- | :---: | :--- | :---: |
-| [`zanex-dev/reiji-maigo`](https://github.com/zanex-dev/reiji-maigo) | **零时迷子** | `v0.2.1` | 零依赖双层工作记忆、双时态状态机、三蜂蒸馏与 MCP 微内核<br/>*Zero-dependency two-tier working memory, bitemporal state machine, headless three-bee distillation &amp; MCP microkernel* | PolyForm NC 1.0 |
-| [`zanex-dev/rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin) | **螺旋风琴** | `v0.5.1` | 前瞻意图滚筒、封绝只读沙箱、VoI 破封门控与耳语蓄水池微内核<br/>*Prospective-intent cylinder, Fuzetsu read-only sandbox, VoI unseal gate &amp; whisper reservoir microkernel* | PolyForm NC 1.0 |
-| [`zanex-dev/shinobu`](https://github.com/zanex-dev/shinobu) | **忍野忍** | `v1.2.0` | 零依赖 AI 伴侣微内核运行时（本地桌面 + 7×24 云边协同 + 4 锁 Telegram）<br/>*Zero-dependency AI companion microkernel runtime (local desktop + 7×24 cloud-edge sync + 4-lock Telegram)* | PolyForm NC 1.0 |
+| [`zanex-dev/reiji-maigo`](https://github.com/zanex-dev/reiji-maigo) | **零时迷子** | `v0.3.0` | 零依赖双层工作记忆、双时态状态机、三蜂蒸馏与 MCP 微内核<br/>*Zero-dependency two-tier working memory, bitemporal state machine, headless three-bee distillation &amp; MCP microkernel* | PolyForm NC 1.0 |
+| [`zanex-dev/rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin) | **螺旋风琴** | `v0.6.0` | 前瞻意图滚筒、封绝只读沙箱、VoI 破封门控与耳语蓄水池微内核<br/>*Prospective-intent cylinder, Fuzetsu read-only sandbox, VoI unseal gate &amp; whisper reservoir microkernel* | PolyForm NC 1.0 |
+| [`zanex-dev/shinobu`](https://github.com/zanex-dev/shinobu) | **忍野忍** | `v1.3.0` | 零依赖 AI 伴侣微内核运行时（本地桌面 + 7×24 云边协同 + 4 锁 Telegram）<br/>*Zero-dependency AI companion microkernel runtime (local desktop + 7×24 cloud-edge sync + 4-lock Telegram)* | PolyForm NC 1.0 |
 | [`zanex-dev/acerola-orion`](https://github.com/zanex-dev/acerola-orion) | **雅赛劳拉莉昂** | `v2.4.5` | Antigravity 7 位小数配额星盘、250s 缓存余温雷达、隐私账本与时光保险箱<br/>*7-decimal quota astrolabe, 250s KV cache warmth radar, privacy ledger &amp; immutable version vault* | PolyForm NC 1.0 |
 | [`zanex-dev/agent-blindfold`](https://github.com/zanex-dev/agent-blindfold) | **刃下心** | `v1.2.0` | Coding Agent 本地媒体隐私与防封号 `PreToolUse` 物理防火墙<br/>*Physical `PreToolUse` firewall for Coding Agent local media privacy &amp; anti-ban isolation* | PolyForm NC 1.0 |
 | [`zanex-dev/kiss-shot`](https://github.com/zanex-dev/kiss-shot) | **铁血** | `v1.3.0` | 不可信云 GPU 端到端 AES-256-GCM 加密推理桥与瞬时密文信箱<br/>*End-to-end AES-256-GCM encrypted inference bridge &amp; ephemeral ciphertext dropbox over untrusted cloud GPUs* | PolyForm NC 1.0 |
@@ -63,8 +63,8 @@
 
 ### 四维咬合机制 · Four-Zone Interlock
 
-- **① 顶层运行时宿主（Host Runtime）**：[`shinobu`](https://github.com/zanex-dev/shinobu)（`v1.2.0`）提供桌面 + 7×24 云边 + 四重锁 Telegram 的零依赖宿主底座；同时其余 5 核通过标准 MCP / Hook / CLI 协议对外暴露，完全兼容任意主流编码智能体。
-- **② 黄金前缀脊柱 × 时空认知双翼（100% Locked L0 KV Spine）**：左翼 [`reiji-maigo`](https://github.com/zanex-dev/reiji-maigo)（`v0.2.1`，向后双时态记忆 + 三蜂蒸馏）与右翼 [`rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin)（`v0.5.1`，向前 TriggerPin + 封绝只读预演 + VoI 耳语门控）仅在需要时经尾部/工具回执按需注入，守住 L0 系统提示词前缀 **100% 锁定、零击穿**。
+- **① 顶层运行时宿主（Host Runtime）**：[`shinobu`](https://github.com/zanex-dev/shinobu)（`v1.3.0`）提供桌面 + 7×24 云边 + 四重锁 Telegram 的零依赖宿主底座；同时其余 5 核通过标准 MCP / Hook / CLI 协议对外暴露，完全兼容任意主流编码智能体。
+- **② 黄金前缀脊柱 × 时空认知双翼（100% Locked L0 KV Spine）**：左翼 [`reiji-maigo`](https://github.com/zanex-dev/reiji-maigo)（`v0.3.0`，向后双时态记忆 + 三蜂蒸馏）与右翼 [`rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin)（`v0.6.0`，向前 TriggerPin + 封绝只读预演 + VoI 耳语门控）仅在需要时经尾部/工具回执按需注入，守住 L0 系统提示词前缀 **100% 锁定、零击穿**。
 - **③ 旁路观测与版本冷库（Sidecar Telemetry & Vault）**：[`acerola-orion`](https://github.com/zanex-dev/acerola-orion)（`v2.4.5`）零侵入旁路运行，实时追踪 250s KV 余温雷达、7 位精度配额与 200K 上下文水位，并在迭代验收后将历史版本经 SHA-256 校验外迁封存至外部不可删冷库。
 - **④ 向内 / 向外零信任双防线（Dual Zero-Trust Perimeter）**：向内由 [`agent-blindfold`](https://github.com/zanex-dev/agent-blindfold)（`v1.2.0`）借 `PreToolUse` 钩子物理挡住本机隐私媒体与越界路径；向外由 [`kiss-shot`](https://github.com/zanex-dev/kiss-shot)（`v1.3.0`）通过端到端 `AES-256-GCM` 密文信箱，将三蜂蒸馏与重推理算力安全卸载至不可信云 GPU。
 
