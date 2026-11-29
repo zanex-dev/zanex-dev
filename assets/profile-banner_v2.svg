@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="琢玹 (zanex-dev) — Zero-Dependency, Cache-Locked &amp; Zero-Trust AI Agent Microkernels">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="52%" stop-color="#0f141e"/>
+      <stop offset="100%" stop-color="#170f16"/>
+    </linearGradient>
+    <radialGradient id="crimsonGlow" cx="78%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#be123c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="18%" cy="22%" r="38%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#e11d48" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#e11d48" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#microGrid)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#crimsonGlow)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#amberGlow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- Top Telemetry Hairline -->
+  <line x1="48" y1="36" x2="720" y2="36" stroke="url(#goldLine)" stroke-width="1.5" stroke-opacity="0.75"/>
+  <circle cx="48" cy="36" r="3" fill="#f59e0b"/>
+  <text x="64" y="40" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.2">
+    ZANEX MICROKERNEL FOUNDRY  //  PYTHON 3.15+ STDLIB  //  ZERO-TRUST CORE
+  </text>
+
+  <!-- Left Brand Block -->
+  <g transform="translate(48, 86)">
+    <text x="0" y="44" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="700" letter-spacing="3">
+      琢玹
+    </text>
+    <text x="134" y="42" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="600" letter-spacing="1.5">
+      / zanex-dev
+    </text>
+
+    <text x="2" y="82" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" letter-spacing="1.4">
+      金声玉振，君子之器  ·  Forging Zero-Trust Microkernels &amp; Security Guardrails for AI Agents
+    </text>
+
+    <!-- Three Engineering Iron Laws Pills -->
+    <g transform="translate(0, 114)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="214" height="34" rx="6" fill="#111827" fill-opacity="0.88" stroke="#3776ab" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4" fill="#38bdf8"/>
+      <text x="30" y="21" fill="#e2e8f0">0 Core Deps · Stdlib</text>
+
+      <!-- Pill 2 -->
+      <rect x="228" y="0" width="234" height="34" rx="6" fill="#111827" fill-opacity="0.88" stroke="#d97706" stroke-opacity="0.75" stroke-width="1"/>
+      <circle cx="244" cy="17" r="4" fill="#fbbf24"/>
+      <text x="258" y="21" fill="#e2e8f0">100% Locked L0 KV Cache</text>
+
+      <!-- Pill 3 -->
+      <rect x="476" y="0" width="236" height="34" rx="6" fill="#111827" fill-opacity="0.88" stroke="#059669" stroke-opacity="0.75" stroke-width="1"/>
+      <circle cx="492" cy="17" r="4" fill="#34d399"/>
+      <text x="506" y="21" fill="#e2e8f0">127.0.0.1 · 3s Audit</text>
+    </g>
+
+    <!-- Footer Metadata -->
+    <text x="2" y="182" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.8">
+      6 PUBLIC MICROKERNELS  ·  POLYFORM NONCOMMERCIAL 1.0.0  ·  WHITE-HAT CORE / ZERO BLOAT
+    </text>
+  </g>
+
+  <!-- Right Astrolabe / Hex-Kernel Constellation Diagram -->
+  <g transform="translate(975, 160)">
+    <!-- Concentric Precision Rings -->
+    <circle cx="0" cy="0" r="126" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.7"/>
+    <circle cx="0" cy="0" r="96" fill="none" stroke="url(#ringStroke)" stroke-width="1.4" stroke-opacity="0.85"/>
+    <circle cx="0" cy="0" r="56" fill="#0b0f19" fill-opacity="0.85" stroke="#be123c" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="30" fill="#131926" stroke="#f59e0b" stroke-opacity="0.8" stroke-width="1.2"/>
+
+    <!-- Crosshair & Hex Spokes -->
+    <line x1="-136" y1="0" x2="136" y2="0" stroke="#1e293b" stroke-width="1"/>
+    <line x1="0" y1="-136" x2="0" y2="136" stroke="#1e293b" stroke-width="1"/>
+    <polygon points="0,-96 83,-48 83,48 0,96 -83,48 -83,-48" fill="none" stroke="#475569" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- Spoke Connections -->
+    <line x1="0" y1="0" x2="0" y2="-96" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="83" y2="-48" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="83" y2="48" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="96" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="-83" y2="48" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="-83" y2="-48" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Center Core Label -->
+    <text x="0" y="-3" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">CORE</text>
+    <text x="0" y="12" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">STDLIB</text>
+
+    <!-- 6 Microkernel Orbital Nodes -->
+    <!-- 1. Top: reiji-maigo -->
+    <circle cx="0" cy="-96" r="6" fill="#090b10" stroke="#e11d48" stroke-width="2"/>
+    <circle cx="0" cy="-96" r="2.2" fill="#fda4af"/>
+    <text x="0" y="-110" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">reiji-maigo</text>
+
+    <!-- 2. Top-Right: rasen-fuukin -->
+    <circle cx="83" cy="-48" r="6" fill="#090b10" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="83" cy="-48" r="2.2" fill="#fde68a"/>
+    <text x="96" y="-52" text-anchor="start" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">rasen-fuukin</text>
+
+    <!-- 3. Bottom-Right: acerola-orion -->
+    <circle cx="83" cy="48" r="6" fill="#090b10" stroke="#10b981" stroke-width="2"/>
+    <circle cx="83" cy="48" r="2.2" fill="#6ee7b7"/>
+    <text x="96" y="52" text-anchor="start" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">acerola-orion</text>
+
+    <!-- 4. Bottom: shinobu -->
+    <circle cx="0" cy="96" r="6" fill="#090b10" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="0" cy="96" r="2.2" fill="#bae6fd"/>
+    <text x="0" y="117" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">shinobu</text>
+
+    <!-- 5. Bottom-Left: agent-blindfold -->
+    <circle cx="-83" cy="48" r="6" fill="#090b10" stroke="#e11d48" stroke-width="2"/>
+    <circle cx="-83" cy="48" r="2.2" fill="#fda4af"/>
+    <text x="-96" y="52" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">agent-blindfold</text>
+
+    <!-- 6. Top-Left: kiss-shot -->
+    <circle cx="-83" cy="-48" r="6" fill="#090b10" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="-83" cy="-48" r="2.2" fill="#fde68a"/>
+    <text x="-96" y="-52" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">kiss-shot</text>
+  </g>
+</svg>

@@ -1,0 +1,521 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="zanex-dev Ecosystem Synergy — 6 Orthogonal Microkernels Interlocked Around a 100% Locked L0 KV Cache Spine">
+  <defs>
+    <!-- Canvas & Atmospheric Gradients (Aligned with profile-banner.svg) -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="52%" stop-color="#0f141e"/>
+      <stop offset="100%" stop-color="#170f16"/>
+    </linearGradient>
+    <radialGradient id="crimsonGlow" cx="72%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#be123c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="38%" cy="32%" r="40%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="22%" cy="84%" r="34%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="88%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.15"/>
+      <stop offset="65%" stop-color="#8b5cf6" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent Lines & Card Gradients -->
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#e11d48" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="spineFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22190c"/>
+      <stop offset="50%" stop-color="#18120c"/>
+      <stop offset="100%" stop-color="#1d130e"/>
+    </linearGradient>
+    <linearGradient id="spineStroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131926" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0c111b" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="subPanelSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161d2d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0f1522" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="warmthBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="waterlineBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+
+    <!-- Micro Grid Pattern -->
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#fb923c"/>
+    </marker>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#microGrid)"/>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#crimsonGlow)"/>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#amberGlow)"/>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#emeraldGlow)"/>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="url(#violetGlow)"/>
+  <rect x="1" y="1" width="1198" height="638" rx="15" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- Header Telemetry Bar -->
+  <line x1="36" y1="30" x2="770" y2="30" stroke="url(#goldLine)" stroke-width="1.5" stroke-opacity="0.78"/>
+  <circle cx="36" cy="30" r="3" fill="#f59e0b"/>
+  <text x="48" y="25" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">
+    ECOSYSTEM SYNERGY  //  6 ORTHOGONAL MICROKERNELS  //  0 HARD CROSS-DEPENDENCIES
+  </text>
+  <rect x="820" y="16" width="344" height="24" rx="12" fill="#171b26" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="992" y="32" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" letter-spacing="0.9">
+    INTERLOCK FULL STACK  OR  DROP-IN SOLO
+  </text>
+  <text x="36" y="54" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">
+    Four interlocking zones around an immutable prompt prefix: Host Runtime · Past/Future Cognitive Wings · Sidecar Telemetry · Dual Zero-Trust Perimeter.
+  </text>
+
+  <!-- ===================================================================== -->
+  <!-- ZONE 1: TOP HOST RUNTIME (shinobu / Coding Agent Host)                -->
+  <!-- ===================================================================== -->
+  <g id="zone-host">
+    <rect x="36" y="72" width="828" height="92" rx="12" fill="url(#cardSurface)" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 48 72 L 852 72" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.85"/>
+
+    <text x="54" y="92" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">
+      01 // HOST RUNTIME LAYER
+    </text>
+    <text x="846" y="92" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      COMPANION OR ANY CODING AGENT HOST
+    </text>
+
+    <text x="54" y="121" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700">
+      shinobu
+    </text>
+    <rect x="138" y="105" width="58" height="20" rx="6" fill="#291d0e" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="167" y="119" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v1.2.0
+    </text>
+    <text x="208" y="120" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+      Zero-Dep Host Runtime — or plug directly into Claude Code, Gemini CLI, Codex &amp; MCP hosts
+    </text>
+
+    <!-- Feature Pills -->
+    <rect x="54" y="133" width="164" height="22" rx="6" fill="#171e2c" stroke="#334155" stroke-width="0.9"/>
+    <text x="136" y="148" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">
+      Local Desktop Shell
+    </text>
+
+    <rect x="228" y="133" width="170" height="22" rx="6" fill="#171e2c" stroke="#334155" stroke-width="0.9"/>
+    <text x="313" y="148" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">
+      7x24 Cloud-Edge Loop
+    </text>
+
+    <rect x="408" y="133" width="164" height="22" rx="6" fill="#171e2c" stroke="#334155" stroke-width="0.9"/>
+    <text x="490" y="148" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">
+      4-Lock Telegram Bot
+    </text>
+
+    <rect x="582" y="133" width="264" height="22" rx="6" fill="#1b1710" stroke="#d97706" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="714" y="148" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">
+      MCP / Hook / CLI Agnostic Interface
+    </text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CONNECTORS: ZONE 1 <-> ZONE 2 (y = 164..204)                          -->
+  <!-- ===================================================================== -->
+  <g id="connectors-top-mid">
+    <!-- Left Wing Recall Flow -->
+    <line x1="188" y1="202" x2="188" y2="168" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrowCyan)" marker-start="url(#arrowCyan)"/>
+    <text x="198" y="189" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Recall &amp; Evidence
+    </text>
+
+    <!-- Center Locked Spine Stem -->
+    <line x1="450" y1="164" x2="450" y2="201" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+    <text x="462" y="189" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Locked Prompt Prefix
+    </text>
+
+    <!-- Right Wing VoI Whisper Flow -->
+    <line x1="712" y1="202" x2="712" y2="168" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrowRose)"/>
+    <text x="722" y="189" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      VoI Whisper Surface
+    </text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ZONE 2: COGNITIVE WINGS + 100% LOCKED L0 KV CACHE SPINE               -->
+  <!-- ===================================================================== -->
+  <!-- Left Wing: reiji-maigo (Past / Memory) -->
+  <g id="zone-reiji">
+    <rect x="36" y="204" width="304" height="210" rx="12" fill="url(#cardSurface)" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1.2"/>
+    <path d="M 48 204 L 328 204" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.85"/>
+
+    <text x="54" y="225" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      02A // PAST · MEMORY WING
+    </text>
+
+    <text x="54" y="253" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700">
+      reiji-maigo
+    </text>
+    <rect x="166" y="237" width="58" height="20" rx="6" fill="#0d2233" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="195" y="251" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v0.2.1
+    </text>
+
+    <text x="54" y="275" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.8">
+      Two-Tier Bitemporal Memory Microkernel
+    </text>
+
+    <!-- Sub-card 1 -->
+    <rect x="54" y="287" width="268" height="50" rx="8" fill="url(#subPanelSurface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="66" y="306" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      ActivePool + MemoryCard
+    </text>
+    <text x="66" y="325" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">
+      MemoRRF 3-channel hybrid recall &amp; audit
+    </text>
+
+    <!-- Sub-card 2 -->
+    <rect x="54" y="345" width="268" height="56" rx="8" fill="url(#subPanelSurface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="66" y="364" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      Headless Three-Bee Swarm
+    </text>
+    <text x="66" y="381" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      Midnight distillation &amp; epoch cold archive
+    </text>
+    <text x="66" y="395" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">
+      Tail / tool-receipt append only
+    </text>
+  </g>
+
+  <!-- Center Spine: 100% Locked L0 KV Cache Spine -->
+  <g id="zone-spine">
+    <rect x="368" y="204" width="164" height="210" rx="12" fill="url(#spineFill)" stroke="url(#spineStroke)" stroke-width="1.6"/>
+
+    <!-- Minimal Lock Emblem -->
+    <rect x="441" y="220" width="18" height="13" rx="3" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+    <path d="M 445 220 L 445 215 A 5 5 0 0 1 455 215 L 455 220" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+    <circle cx="450" cy="226.5" r="1.7" fill="#fbbf24"/>
+
+    <text x="450" y="251" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="0.6">
+      100% LOCKED
+    </text>
+    <text x="450" y="268" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">
+      L0 KV CACHE SPINE
+    </text>
+
+    <!-- Locked Prefix Slots -->
+    <rect x="384" y="281" width="132" height="20" rx="5" fill="#261b0e" stroke="#d97706" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="450" y="295" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">
+      System + Rules [FIXED]
+    </text>
+
+    <rect x="384" y="307" width="132" height="20" rx="5" fill="#261b0e" stroke="#d97706" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="450" y="321" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">
+      Tool Schemas [FIXED]
+    </text>
+
+    <rect x="384" y="333" width="132" height="20" rx="5" fill="#17241c" stroke="#10b981" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="450" y="347" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">
+      Append Tail Only
+    </text>
+
+    <text x="450" y="375" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      On-demand tail &amp; receipt
+    </text>
+    <text x="450" y="391" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      injection across wings
+    </text>
+    <text x="450" y="406" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600">
+      ZERO PREFIX BUST
+    </text>
+  </g>
+
+  <!-- Wing <-> Spine Bridges (Clean 28px Horizontal Channels) -->
+  <line x1="342" y1="309" x2="365" y2="309" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowAmber)" marker-start="url(#arrowCyan)"/>
+  <line x1="535" y1="309" x2="558" y2="309" stroke="#f43f5e" stroke-width="1.8" marker-end="url(#arrowRose)" marker-start="url(#arrowAmber)"/>
+
+  <!-- Right Wing: rasen-fuukin (Future / Prospective Intent) -->
+  <g id="zone-rasen">
+    <rect x="560" y="204" width="304" height="210" rx="12" fill="url(#cardSurface)" stroke="#f43f5e" stroke-opacity="0.52" stroke-width="1.2"/>
+    <path d="M 572 204 L 852 204" stroke="#f43f5e" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.85"/>
+
+    <text x="578" y="225" fill="#fb7185" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      02B // FUTURE · INTENT WING
+    </text>
+
+    <text x="578" y="253" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700">
+      rasen-fuukin
+    </text>
+    <rect x="706" y="237" width="58" height="20" rx="6" fill="#2c0f19" stroke="#f43f5e" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="735" y="251" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v0.5.1
+    </text>
+
+    <text x="578" y="275" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.8">
+      Prospective Intent &amp; Whisper Gate Kernel
+    </text>
+
+    <!-- Sub-card 1 -->
+    <rect x="578" y="287" width="268" height="50" rx="8" fill="url(#subPanelSurface)" stroke="#4c1d2e" stroke-width="1"/>
+    <text x="590" y="306" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      TriggerPin + Fuzetsu Rehearsal
+    </text>
+    <text x="590" y="325" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">
+      Read-only dry-run checks before firing
+    </text>
+
+    <!-- Sub-card 2 -->
+    <rect x="578" y="345" width="268" height="56" rx="8" fill="url(#subPanelSurface)" stroke="#4c1d2e" stroke-width="1"/>
+    <text x="590" y="364" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      VoI Whisper Gate + SHA-256 Chain
+    </text>
+    <text x="590" y="381" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      Surfaces high-value cues on trigger match
+    </text>
+    <text x="590" y="395" fill="#fb7185" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">
+      Tamper-evident append-only audit log
+    </text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CONNECTORS: ZONE 2 <-> ZONE 4 (y = 414..458)                          -->
+  <!-- ===================================================================== -->
+  <g id="connectors-mid-bot">
+    <!-- Left Inbound Shield Gate -->
+    <line x1="188" y1="455" x2="188" y2="418" stroke="#10b981" stroke-width="1.6" marker-end="url(#arrowEmerald)" marker-start="url(#arrowEmerald)"/>
+    <text x="200" y="440" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Inbound PreToolUse Guard
+    </text>
+
+    <!-- Right Outbound Cloud GPU Offload -->
+    <line x1="712" y1="417" x2="712" y2="454" stroke="#fb923c" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrowOrange)" marker-start="url(#arrowOrange)"/>
+    <text x="700" y="440" text-anchor="end" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Encrypted Offload (Three-Bee / Heavy LLM)
+    </text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ZONE 4: BOTTOM DUAL ZERO-TRUST PERIMETER                              -->
+  <!-- ===================================================================== -->
+  <!-- Left Shield: agent-blindfold (Inbound Local Privacy) -->
+  <g id="zone-blindfold">
+    <rect x="36" y="458" width="400" height="148" rx="12" fill="url(#cardSurface)" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 48 458 L 424 458" stroke="#10b981" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.85"/>
+
+    <text x="54" y="479" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      04A // INBOUND SHIELD · LOCAL PRIVACY
+    </text>
+
+    <text x="54" y="507" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700">
+      agent-blindfold
+    </text>
+    <rect x="208" y="491" width="58" height="20" rx="6" fill="#0d261e" stroke="#10b981" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="237" y="505" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v1.2.0
+    </text>
+
+    <text x="54" y="532" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">
+      PreToolUse Physical Media &amp; Anti-Ban Firewall
+    </text>
+    <text x="54" y="553" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2">
+      Blocks personal images/media &amp; unauthorized paths pre-execution
+    </text>
+
+    <rect x="54" y="569" width="122" height="22" rx="6" fill="#10231d" stroke="#10b981" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="115" y="584" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Timed TTL Grants
+    </text>
+
+    <rect x="184" y="569" width="112" height="22" rx="6" fill="#10231d" stroke="#10b981" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="240" y="584" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Anti-Tamper Lock
+    </text>
+
+    <rect x="304" y="569" width="114" height="22" rx="6" fill="#10231d" stroke="#10b981" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="361" y="584" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Fail-Closed Hook
+    </text>
+  </g>
+
+  <!-- Right Bridge: kiss-shot (Outbound Untrusted Cloud GPU) -->
+  <g id="zone-kissshot">
+    <rect x="464" y="458" width="400" height="148" rx="12" fill="url(#cardSurface)" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 476 458 L 852 458" stroke="#fb923c" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.85"/>
+
+    <text x="482" y="479" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      04B // OUTBOUND BRIDGE · UNTRUSTED CLOUD GPU
+    </text>
+
+    <text x="482" y="507" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700">
+      kiss-shot
+    </text>
+    <rect x="580" y="491" width="58" height="20" rx="6" fill="#2c170b" stroke="#fb923c" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="609" y="505" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v1.3.0
+    </text>
+
+    <text x="482" y="532" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">
+      AES-256-GCM Encrypted Inference &amp; Ciphertext Dropbox
+    </text>
+    <text x="482" y="553" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2">
+      Safely offloads Three-Bee distillation &amp; heavy reasoning to GPUs
+    </text>
+
+    <rect x="482" y="569" width="128" height="22" rx="6" fill="#26160c" stroke="#fb923c" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="546" y="584" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      E2E AES-256-GCM
+    </text>
+
+    <rect x="618" y="569" width="114" height="22" rx="6" fill="#26160c" stroke="#fb923c" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="675" y="584" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Ephemeral Box
+    </text>
+
+    <rect x="740" y="569" width="106" height="22" rx="6" fill="#26160c" stroke="#fb923c" stroke-opacity="0.4" stroke-width="0.9"/>
+    <text x="793" y="584" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      Zero Plaintext
+    </text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SIDE TELEMETRY TAPS (x = 864..900 -> Zone 3 Sidecar)                  -->
+  <!-- ===================================================================== -->
+  <g id="connectors-sidecar">
+    <!-- Tap from Host Runtime (Session & 200K Waterline) -->
+    <line x1="866" y1="118" x2="897" y2="118" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrowViolet)"/>
+    <!-- Tap from Cognitive Wings / KV Spine (250s Warmth & Quota) -->
+    <line x1="866" y1="309" x2="897" y2="309" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrowViolet)"/>
+    <!-- Tap from Artifacts / Releases (Version Vault Seal) -->
+    <line x1="866" y1="532" x2="897" y2="532" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrowViolet)"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ZONE 3: RIGHT SIDECAR OBSERVABILITY & VERSION VAULT (acerola-orion)   -->
+  <!-- ===================================================================== -->
+  <g id="zone-orion">
+    <rect x="900" y="72" width="264" height="534" rx="12" fill="url(#cardSurface)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 912 72 L 1152 72" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.88"/>
+
+    <text x="918" y="92" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      03 // SIDECAR OBSERVABILITY
+    </text>
+
+    <text x="918" y="121" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700">
+      acerola-orion
+    </text>
+    <rect x="1084" y="105" width="60" height="20" rx="6" fill="#211638" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="1114" y="119" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+      v2.4.5
+    </text>
+
+    <text x="918" y="143" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">
+      Zero-Intrusion Radar, Ledger &amp; Vault
+    </text>
+    <line x1="918" y1="158" x2="1146" y2="158" stroke="#334155" stroke-opacity="0.6" stroke-width="1"/>
+
+    <!-- Sidecar Module A: 250s KV Warmth Radar -->
+    <rect x="918" y="172" width="228" height="90" rx="8" fill="url(#subPanelSurface)" stroke="#3b2c63" stroke-width="1"/>
+    <text x="930" y="191" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      250s KV Warmth Radar
+    </text>
+    <text x="930" y="210" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      Tracks live prompt-cache TTL decay
+    </text>
+    <rect x="930" y="223" width="204" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="930" y="223" width="152" height="7" rx="3.5" fill="url(#warmthBar)"/>
+    <text x="930" y="248" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">
+      HOT CACHE WINDOW · ZERO COLD CLIFF
+    </text>
+
+    <!-- Sidecar Module B: 7-Decimal Quota Engine -->
+    <rect x="918" y="274" width="228" height="90" rx="8" fill="url(#subPanelSurface)" stroke="#3b2c63" stroke-width="1"/>
+    <text x="930" y="293" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      7-Decimal Quota Ledger
+    </text>
+    <text x="930" y="312" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      High-precision burn rate &amp; pool cap
+    </text>
+    <rect x="930" y="324" width="204" height="24" rx="5" fill="#131024" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="1032" y="340" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+      DELTA: 0.0000001 PRECISION
+    </text>
+
+    <!-- Sidecar Module C: 200K Context Waterline -->
+    <rect x="918" y="376" width="228" height="90" rx="8" fill="url(#subPanelSurface)" stroke="#3b2c63" stroke-width="1"/>
+    <text x="930" y="395" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      200K Waterline Guard
+    </text>
+    <text x="930" y="414" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      EOQ checkpointing &amp; task-card relay
+    </text>
+    <rect x="930" y="427" width="204" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="930" y="427" width="128" height="7" rx="3.5" fill="url(#waterlineBar)"/>
+    <text x="930" y="452" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">
+      CONTEXT BUDGET SAFE · CLEAN HANDOFF
+    </text>
+
+    <!-- Sidecar Module D: Immutable Version Vault -->
+    <rect x="918" y="478" width="228" height="110" rx="8" fill="url(#subPanelSurface)" stroke="#3b2c63" stroke-width="1"/>
+    <text x="930" y="497" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      Immutable Version Vault
+    </text>
+    <text x="930" y="516" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      SHA-256 verified seal of prior builds
+    </text>
+    <text x="930" y="534" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8">
+      Migrates to external append-only cold
+    </text>
+    <rect x="930" y="549" width="204" height="24" rx="6" fill="#1c1530" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="1032" y="565" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      ZERO-DELETE ARCHIVE SEAL
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="36" y="627" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.1">
+    PYTHON 3.15+ STDLIB  ·  ZERO BLOAT  ·  FAIL-CLOSED SECURITY  ·  STANDALONE OR UNIFIED
+  </text>
+  <text x="1164" y="627" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    github.com/zanex-dev
+  </text>
+</svg>

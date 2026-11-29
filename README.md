@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="琢玹 (zanex / zanex-dev) — 金声玉振，君子之器 · Forging Zero-Trust Microkernels &amp; Security Guardrails for AI Agents" />
+  <img src="assets/profile-banner_v2.svg" width="100%" alt="琢玹 (zanex / zanex-dev) — 金声玉振，君子之器 · Forging Zero-Trust Microkernels &amp; Security Guardrails for AI Agents" />
 </p>
 
 <h1 align="center">琢玹 (<code>zanex</code> / <code>zanex-dev</code>)</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Core%20Deps-0%20(Python%203.10%2B%20Stdlib)-3776AB" alt="0 Third-Party Core Deps (Python 3.10+ Stdlib)" />
+  <img src="https://img.shields.io/badge/Core%20Deps-0%20(Python%203.15%2B%20Stdlib)-3776AB" alt="0 Third-Party Core Deps (Python 3.15+ Stdlib)" />
   <img src="https://img.shields.io/badge/L0%20Prompt%20KV%20Cache-100%25%20Locked-d97706" alt="100% Locked L0 Prompt KV Cache" />
   <img src="https://img.shields.io/badge/Zero--Trust-127.0.0.1%20%2F%203s%20Audit-059669" alt="127.0.0.1 / Physical Zero-Trust" />
   <img src="https://img.shields.io/badge/Microkernels-6%20Public%20Repos-be123c" alt="6 Public Microkernels" />
@@ -24,9 +24,9 @@
 >
 > *No bloated wrappers, no dependency jungles, no opaque telemetry. Every primitive here is forged as an orthogonal, inspectable microkernel built for real daily agent workloads.*
 
-1. **`0 Third-Party Core Deps (Python 3.10+ Stdlib)` — 零第三方核心依赖**
-   - 核心内核仅依赖 Python 3.10+ 标准库与本地单文件 SQLite WAL；无常驻重型向量库、无隐式后台下载、无供应链漂移。
-   - *Pure Python 3.10+ stdlib & single-file SQLite WAL at the core — zero external daemons, zero supply-chain drift.*
+1. **`0 Third-Party Core Deps (Python 3.15+ Stdlib)` — 零第三方核心依赖**
+   - 核心内核仅依赖 Python 3.15+ 标准库与本地单文件 SQLite WAL；无常驻重型向量库、无隐式后台下载、无供应链漂移。
+   - *Pure Python 3.15+ stdlib & single-file SQLite WAL at the core — zero external daemons, zero supply-chain drift.*
 2. **`100% Locked L0 Prompt KV Cache (Anti-MemoryTax)` — 锁死前缀缓存，消灭记忆税**
    - 严控系统前缀不可变性，避免记忆注入、状态刷新或工具编排反复击穿 Prompt KV Cache，同时提供 7 位小数精度配额与余温观测。
    - *Strict L0 prefix immutability so memory, intent routing, and tooling never thrash your KV cache or burn silent MemoryTax.*
@@ -54,7 +54,7 @@
 ## 微内核生态协同 · Ecosystem Synergy
 
 <p align="center">
-  <img src="assets/ecosystem-synergy_v1.svg" width="100%" alt="zanex-dev 6-Microkernel Ecosystem Synergy Architecture" />
+  <img src="assets/ecosystem-synergy_v2.svg" width="100%" alt="zanex-dev 6-Microkernel Ecosystem Synergy Architecture" />
 </p>
 
 6 个微内核之间保持 **0 相互硬依赖**——既可以全栈合体构成 7×24 零信任智能体闭环，也可以按需单拎任意 1 个核直接插入你现有的开发工作流（Claude Code / Gemini CLI / Codex / 任意 MCP 宿主）。
