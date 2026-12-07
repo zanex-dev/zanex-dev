@@ -50,6 +50,16 @@
 | [`zanex-dev/agent-blindfold`](https://github.com/zanex-dev/agent-blindfold) | **刃下心** | `v1.2.0` | Coding Agent 本地媒体隐私与防封号 `PreToolUse` 物理防火墙<br/>*Physical `PreToolUse` firewall for Coding Agent local media privacy &amp; anti-ban isolation* | PolyForm NC 1.0 |
 | [`zanex-dev/kiss-shot`](https://github.com/zanex-dev/kiss-shot) | **铁血** | `v1.3.0` | 不可信云 GPU 端到端 AES-256-GCM 加密推理桥与瞬时密文信箱<br/>*End-to-end AES-256-GCM encrypted inference bridge &amp; ephemeral ciphertext dropbox over untrusted cloud GPUs* | PolyForm NC 1.0 |
 
+### 四核合体总成 · Four-Kernel Assembly
+
+Mystes 将现有四核装配为可直接运行的总成容器，独立微内核总数仍为 **7**。
+
+*Mystes assembles four existing kernels into a ready-to-run container; the public microkernel count remains **7**.*
+
+| 仓库 · Repository | 代号 · Codename | 包名与版本 · Package &amp; Version | 核心定位 · Role &amp; Architecture | 协议 |
+| :--- | :--- | :---: | :--- | :---: |
+| [`zanex-dev/mystes`](https://github.com/zanex-dev/mystes) | **Mystes / 密斯提斯** | `shinobu-suite` `v0.1.0` | 四核合体总成容器、无头单写者守护进程、外挂前端插槽与联合协议 `JP-1..JP-10`<br/>*Four-kernel assembly container, headless single-writer daemon, external frontend slot &amp; Joint Protocol `JP-1..JP-10`* | PolyForm NC 1.0<br/>*(协议/模板 · Protocols/templates: CC0-1.0 OR MIT)* |
+
 ---
 
 ## 微内核生态协同 · Ecosystem Synergy
@@ -61,6 +71,10 @@
 7 个微内核之间保持 **0 相互硬依赖**——既可以全栈合体构成 7×24 零信任智能体闭环，也可以按需单拎任意 1 个核直接插入你现有的开发工作流（Claude Code / Gemini CLI / Codex / 任意 MCP 宿主）。
 
 *All 7 microkernels have **zero hard cross-dependencies** — interlock the full stack for a 7×24 zero-trust agent loop, or drop any single kernel standalone into your existing coding agent.*
+
+[`Mystes / 密斯提斯`](https://github.com/zanex-dev/mystes)（`shinobu-suite` `v0.1.0`）通过联合协议 [`JP-1..JP-10`](https://github.com/zanex-dev/mystes/blob/main/JOINT_PROTOCOL_ZH.md) 显式装配 `shinobu`、`reiji-maigo`、`rasen-fuukin` 与 `jizaihou`，提供本地无头单写者守护进程与外挂前端插槽；其余外围组件继续按需旁路接入。
+
+*[Mystes](https://github.com/zanex-dev/mystes) (`shinobu-suite` `v0.1.0`) explicitly assembles `shinobu`, `reiji-maigo`, `rasen-fuukin`, and `jizaihou` under [Joint Protocol `JP-1..JP-10`](https://github.com/zanex-dev/mystes/blob/main/JOINT_PROTOCOL.md), providing a local headless single-writer daemon and an external frontend slot; perimeter components remain optional sidecars.*
 
 ### 五维咬合机制 · Five-Zone Interlock
 
