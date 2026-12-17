@@ -63,7 +63,7 @@
 | 所属层 | 仓库 | 代号 | 版本 | 核心定位 | 协议 |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | **宿主** | [`zanex-dev/shinobu`](https://github.com/zanex-dev/shinobu) | **忍野忍** · Shinobu | `v1.6.0` | AI 伴侣微内核运行时——冻结 L0 前缀、本地桌面 + 7×24 云边协同、四重锁 Telegram、HTTP/SSE 与外挂前端插槽 | PolyForm NC 1.0<br/>*（协议/内联 Manifest：MIT）* |
-| **桥接** | [`zanex-dev/jizaihou`](https://github.com/zanex-dev/jizaihou) | **自在法** · Jizaihou | `v0.9.0` | 通用软件神经桥接层——`JRP/1.1` 原位干涉协议、四级桌面执行瀑布流与 0-Token 双轨信号微内核 | PolyForm NC 1.0<br/>*（协议/JRP：MIT）* |
+| **桥接** | [`zanex-dev/jizaihou`](https://github.com/zanex-dev/jizaihou) | **自在法** · Jizaihou | `v0.10.0` | 通用软件神经桥接层——`JRP/1.1` 原位干涉协议、四级执行瀑布流、15 面板 Web 工作台、`mcp-desktop` 与 0-Token 信号微内核 | PolyForm NC 1.0<br/>*（协议/JRP：MIT）* |
 | **记忆** | [`zanex-dev/reiji-maigo`](https://github.com/zanex-dev/reiji-maigo) | **零时迷子** · Reiji-Maigo | `v0.4.0` | 双层工作记忆、双时态状态机、三通道混合召回、无头三蜂蒸馏与防记忆税账本 | PolyForm NC 1.0<br/>*（协议：MIT）* |
 | **意图** | [`zanex-dev/rasen-fuukin`](https://github.com/zanex-dev/rasen-fuukin) | **螺旋风琴** · Rasen-Fuukin | `v0.7.0` | 前瞻意图滚筒、封绝只读预演沙箱、VoI 破封门控与锁前缀耳语蓄水池 | PolyForm NC 1.0<br/>*（协议：MIT）* |
 | **观测** | [`zanex-dev/acerola-orion`](https://github.com/zanex-dev/acerola-orion) | **雅赛劳拉莉昂** · Acerola-Orion | `v2.5.0` | 零侵入 7 位小数配额星盘、250s KV 余温雷达、200K 水位看护、Win32 孤儿进程守卫与 SHA-256 版本冷库 | PolyForm NC 1.0<br/>*（协议：MIT）* |
